@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F2FBF8">
+  <title>Calculadora de IVA e IRPF para Autónomos (2026) — Total de Factura y Neto a Cobrar | Cuentasol</title>
+  <meta name="description" content="Calculadora gratuita de factura para autónomos: base imponible, tipo de IVA (21 %, 10 %, 4 %, 0 %) y retención de IRPF (15 %, 7 %, 1 %, 19 %, 0 %). Calcula el total de la factura y el neto a cobrar, también en modo inverso desde el total. En EUR, USD o MXN, sin registro.">
+  <meta name="keywords" content="calculadora iva irpf, calculadora factura autonomo, iva e irpf, retencion irpf autonomo, factura autonomo calculadora, iva 21 10 4, 7 por ciento autonomo nuevo, modelo 303, modelo 111, modelo 130, base imponible, total factura, neto a cobrar, calculadora iva 2026, igic 7, iva mexico 16, calculadora iva e irpf 2026">
+  <meta name="author" content="KJI Studio">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />
+  <link rel="canonical" href="https://koreansumilim.github.io/iva-irpf-autonomo-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cuentasol — Calculadora de IVA e IRPF Autónomo">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Calculadora de IVA e IRPF para Autónomos (2026) — Total de Factura y Neto a Cobrar | Cuentasol">
+  <meta property="og:description" content="Base imponible, IVA (21/10/4/0 %), retención de IRPF (15/7/0 %) y neto a cobrar. Con modo inverso desde el total de la factura y moneda EUR, USD o MXN.">
+  <meta property="og:url" content="https://koreansumilim.github.io/iva-irpf-autonomo-calc/">
+  <meta property="og:image" content="https://koreansumilim.github.io/iva-irpf-autonomo-calc/previews/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cuentasol — Calculadora de IVA e IRPF para autónomos con desglose de factura">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de IVA e IRPF para Autónomos — Cuentasol">
+  <meta name="twitter:description" content="Calcula base imponible, IVA, retención de IRPF y neto a cobrar en segundos. EUR, USD o MXN.">
+  <meta name="twitter:image" content="https://koreansumilim.github.io/iva-irpf-autonomo-calc/previews/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FFF1BF'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23FFB347'/%3E%3Cg stroke='%23F2765A' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M32 9v6M32 49v6M9 32h6M49 32h6M15.7 15.7l4.2 4.2M44.1 44.1l4.2 4.2M48.3 15.7l-4.2 4.2M19.9 44.1l-4.2 4.2'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula el IVA de una factura?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El IVA se calcula multiplicando la base imponible por el tipo de IVA. Con el tipo general del 21 % sobre una base de 1.000,00 €, la cuota de IVA es 210,00 € y el total de la factura es 1.210,00 €. Cuentasol hace el cálculo en ambos sentidos: desde la base imponible o desde el total de la factura si necesitas sacar la base."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué tipos de IVA existen en España en 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En 2026 el tipo general es el 21 %, los tipos reducidos son el 10 % y el 4 %, y existe además un tipo del 0 % para determinadas operaciones (arts. 90 y 91 de la Ley 37/1992 del IVA). En Canarias se aplica el IGIC, con un tipo general del 7 %, y en Ceuta y Melilla, el IPSI. El tipo que corresponde depende de lo que vendes o facturas, no de lo que elijas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué retención de IRPF se aplica a un autónomo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con carácter general, las actividades profesionales soportan una retención del 15 % sobre la base imponible cuando facturas a empresas o a otros autónomos en España. Los profesionales que inician la actividad aplican el 7 % en el año de alta y en los dos siguientes. Existen además tipos del 1 % para estimación objetiva o determinadas actividades empresariales y del 19 % para el arrendamiento de locales. La retención se resta del total de la factura."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuándo se aplica el 7 % por nuevo autónomo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El 7 % se aplica en el período impositivo en que inicias la actividad profesional y en los dos siguientes, siempre que no hayas ejercido actividad profesional alguna el año anterior al inicio (art. 95 del Reglamento del IRPF). Debes comunicarlo por escrito a tu cliente, que está obligado a conservar esa comunicación; si no lo haces, te retendrán el 15 %."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Quién ingresa el IVA y quién ingresa la retención de IRPF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El IVA lo cobras en la factura, pero no es tuyo: lo ingresas tú en Hacienda con el modelo 303. La retención de IRPF la descuenta tu cliente del pago y la ingresa él a tu nombre con el modelo 111. Es un pago a cuenta de tu IRPF, que luego restas en la declaración de la renta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona el modo inverso desde el total de la factura?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si ya tienes el total de la factura con IVA incluido y quieres saber cuánto es la base imponible, divide el total entre 1 más el tipo de IVA expresado en decimal. Por ejemplo, 1.210,00 € entre 1,21 da una base de 1.000,00 € y un IVA de 210,00 €. Cuentasol activa este modo con la opción «Desde total factura»."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es la base imponible?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La base imponible es el importe de la operación antes de impuestos: lo que cobras por tu producto o servicio sin IVA ni retenciones. Sobre ella se calcula la cuota de IVA sumando el tipo al 100 %, y sobre ella se calcula la retención de IRPF restándola. En la factura debe figurar de forma separada, junto al tipo impositivo y la cuota."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cambiar la moneda a USD o MXN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. La calculadora permite mostrar los importes en euros (EUR), dólares estadounidenses (USD) o pesos mexicanos (MXN) para presupuestos y facturas dirigidos a clientes de otros países. Los tipos de IVA e IRPF que vienen por defecto son los de España; si facturas desde México, puedes elegir los tipos del 16 % o del 8 % o escribir el porcentaje que te corresponda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula el neto a cobrar de una factura?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El neto a cobrar es el total de la factura (base imponible más IVA) menos la retención de IRPF. Con una base de 1.000,00 €, IVA del 21 % y retención del 15 %, el total de la factura es 1.210,00 €, la retención es 150,00 € y cobras en tu cuenta 1.060,00 €. El IVA lo ingresas tú después con el modelo 303."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es esta calculadora un asesoramiento fiscal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Cuentasol es una herramienta gratuita de KJI Studio para una primera orientación y no sustituye el asesoramiento fiscal, contable o legal de un asesor o gestor. Los tipos de IVA (21 %, 10 %, 4 % y 0 %) y de retención de IRPF (15 %, 7 %, 1 %, 19 % y 0 %) están comprobados a 23 de diciembre de 2026. Verifica siempre tu situación concreta con un profesional o en la web de la Agencia Tributaria."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Cuentasol — Calculadora de IVA e IRPF para autónomos",
+    "url": "https://koreansumilim.github.io/iva-irpf-autonomo-calc/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "es",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "publisher": { "@type": "Organization", "name": "KJI Studio" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#calculadora">Ir a la calculadora</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Cuentasol inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+            <circle cx="20" cy="20" r="10" fill="#FFB347"/>
+            <g stroke="#F2765A" stroke-width="3" stroke-linecap="round">
+              <path d="M20 4v4M20 32v4M4 20h4M32 20h4M8.7 8.7l2.8 2.8M28.5 28.5l2.8 2.8M31.3 8.7l-2.8 2.8M11.5 28.5l-2.8 2.8"/>
+            </g>
+            <path d="M16 20.5h8M16 17h5a3.5 3.5 0 0 1 0 7h-5v4" stroke="#20303A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Cuentasol</strong>
+          <small>Calculadora de IVA e IRPF para autónomos · por KJI Studio</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Secciones">
+        <a href="#calculadora">Calculadora</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#tipos">Tipos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#fuentes">Fuentes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Gratis · sin registro · IVA e IRPF 2026</p>
+          <h1 id="hero-title">La factura de tu negocio, <em>al céntimo</em></h1>
+          <p class="hero-sub">Pon la base imponible o el total de la factura, elige el tipo de IVA y la retención de IRPF, y en un segundo tienes el <strong>total de la factura</strong> y el <strong>neto que cobras en tu cuenta</strong>. Incluye modo inverso y moneda en euros, dólares o pesos.</p>
+          <div class="hero-chips" aria-label="Características">
+            <span class="chip chip-iva">IVA 21 · 10 · 4 · 0 %</span>
+            <span class="chip chip-irpf">Retención 15 · 7 · 1 · 19 %</span>
+            <span class="chip chip-cur">EUR € · USD $ · MXN $</span>
+            <span class="chip chip-rev">Modo inverso</span>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Ejemplo de factura">
+          <div class="hero-card-top"><span class="hero-card-kicker">Ejemplo de factura</span><span class="hero-card-tag">IVA 21 % · IRPF 15 %</span></div>
+          <div class="mini-line"><span>Base imponible</span><b>1.000,00 €</b></div>
+          <div class="mini-line"><span>IVA 21 %</span><b>+ 210,00 €</b></div>
+          <div class="mini-line mini-total"><span>Total factura</span><b>1.210,00 €</b></div>
+          <div class="mini-line"><span>Retención IRPF 15 %</span><b>− 150,00 €</b></div>
+          <div class="mini-line mini-neto"><span>A cobrar</span><b>1.060,00 €</b></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== CALCULADORA ============================== -->
+    <section id="calculadora" class="calc-section" aria-labelledby="calc-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">La calculadora</p>
+          <h2 id="calc-title">Calcula tu factura en segundos</h2>
+        </div>
+
+        <div class="card calc-card">
+          <div class="calc-top">
+            <div class="seg" role="radiogroup" aria-label="Modo de cálculo">
+              <label class="seg-opt"><input type="radio" name="mode" id="mode-base" value="base" checked><span>Desde base imponible</span></label>
+              <label class="seg-opt"><input type="radio" name="mode" id="mode-total" value="total"><span>Desde total factura</span></label>
+            </div>
+            <div class="seg seg-cur" role="radiogroup" aria-label="Moneda">
+              <label class="seg-opt"><input type="radio" name="currency" id="cur-EUR" value="EUR" checked><span>EUR €</span></label>
+              <label class="seg-opt"><input type="radio" name="currency" id="cur-USD" value="USD"><span>USD $</span></label>
+              <label class="seg-opt"><input type="radio" name="currency" id="cur-MXN" value="MXN"><span>MXN $</span></label>
+            </div>
+          </div>
+
+          <div class="calc-body">
+            <form id="calc-form" novalidate>
+              <div class="amount-block">
+                <label for="amount" id="amount-label">Base imponible</label>
+                <div class="amount-field">
+                  <input type="number" id="amount" name="amount" min="0" step="0.01" inputmode="decimal" value="1000" autocomplete="off">
+                  <span class="amount-cur" id="amount-cur" aria-hidden="true">€</span>
+                </div>
+                <div class="quick-row" aria-label="Importes rápidos">
+                  <button type="button" class="quick-amount" data-value="500">500</button>
+                  <button type="button" class="quick-amount" data-value="1000">1.000</button>
+                  <button type="button" class="quick-amount" data-value="2500">2.500</button>
+                  <button type="button" class="quick-amount" data-value="5000">5.000</button>
+                </div>
+              </div>
+
+              <div class="rate-block">
+                <div class="rate-head">
+                  <label for="iva-rate">Tipo de IVA</label>
+                  <span class="rate-tag">se suma a la base</span>
+                </div>
+                <div class="pills" id="iva-presets" role="group" aria-label="Tipos de IVA">
+                  <button type="button" class="pill iva-preset" data-rate="21" aria-pressed="true">21 %</button>
+                  <button type="button" class="pill iva-preset" data-rate="10" aria-pressed="false">10 %</button>
+                  <button type="button" class="pill iva-preset" data-rate="4" aria-pressed="false">4 %</button>
+                  <button type="button" class="pill iva-preset" data-rate="0" aria-pressed="false">0 %</button>
+                  <button type="button" class="pill pill-alt iva-preset" data-rate="7" aria-pressed="false">IGIC 7 %</button>
+                  <button type="button" class="pill pill-mx iva-preset" data-rate="16" aria-pressed="false" hidden>IVA MX 16 %</button>
+                  <button type="button" class="pill pill-mx iva-preset" data-rate="8" aria-pressed="false" hidden>Frontera 8 %</button>
+                </div>
+                <div class="rate-input-row">
+                  <input type="number" id="iva-rate" name="iva-rate" min="0" max="100" step="0.5" inputmode="decimal" value="21" autocomplete="off">
+                  <span>%</span>
+                </div>
+                <p class="hint" id="iva-hint">Tipo general: la mayoría de productos y servicios (art. 90 LIVA).</p>
+              </div>
+
+              <div class="rate-block">
+                <div class="rate-head">
+                  <label for="irpf-rate">Retención IRPF</label>
+                  <span class="rate-tag">se resta de la base</span>
+                </div>
+                <div class="pills" id="irpf-presets" role="group" aria-label="Tipos de retención de IRPF">
+                  <button type="button" class="pill irpf-preset" data-rate="15" aria-pressed="true">15 %</button>
+                  <button type="button" class="pill irpf-preset" data-rate="7" aria-pressed="false">7 %</button>
+                  <button type="button" class="pill irpf-preset" data-rate="1" aria-pressed="false">1 %</button>
+                  <button type="button" class="pill irpf-preset" data-rate="19" aria-pressed="false">19 %</button>
+                  <button type="button" class="pill irpf-preset" data-rate="0" aria-pressed="false">0 %</button>
+                </div>
+                <div class="rate-input-row">
+                  <input type="number" id="irpf-rate" name="irpf-rate" min="0" max="100" step="0.5" inputmode="decimal" value="15" autocomplete="off">
+                  <span>%</span>
+                </div>
+                <p class="hint" id="irpf-hint">Tipo general en actividades profesionales: 15 % sobre la base imponible (art. 95 RIRPF).</p>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="calc-btn">Calcular</button>
+                <button type="button" class="btn btn-ghost" id="reset-btn">Reiniciar</button>
+                <button type="button" class="btn btn-mini" id="copy-link">Copiar enlace</button>
+              </div>
+              <p class="form-footnote">Tus datos se quedan en este navegador (localStorage): no se envían ni se guardan en ningún servidor.</p>
+            </form>
+
+            <div class="result" id="resultado" aria-live="polite">
+              <div class="result-head">
+                <p class="result-kicker">Lo que cobras en tu cuenta</p>
+                <span class="cur-badge" id="cur-tag">EUR</span>
+              </div>
+              <p class="result-big" id="out-neto">—</p>
+              <p class="result-note" id="out-neto-note">—</p>
+              <p class="mode-badge" id="mode-badge" hidden>Modo inverso activo · desde el total de la factura</p>
+
+              <div class="tiles">
+                <div class="tile tile-base"><span>Base imponible</span><b id="out-base">—</b></div>
+                <div class="tile tile-iva"><span>Cuota IVA</span><b id="out-iva">—</b></div>
+                <div class="tile tile-total"><span>Total factura</span><b id="out-total">—</b></div>
+                <div class="tile tile-irpf"><span>Retención IRPF</span><b id="out-irpf">—</b></div>
+              </div>
+
+              <div class="breakdown">
+                <h3>Desglose en la factura</h3>
+                <div class="brow"><span>Base imponible</span><b id="line-base">—</b></div>
+                <div class="brow"><span>+ IVA <em id="line-iva-label">(21 %)</em></span><b id="line-iva">—</b></div>
+                <div class="brow brow-total"><span>= Total factura</span><b id="line-total">—</b></div>
+                <div class="brow"><span>− Retención IRPF <em id="line-irpf-label">(15 %)</em></span><b id="line-irpf">—</b></div>
+                <div class="brow brow-neto"><span>= Neto a cobrar</span><b id="line-neto">—</b></div>
+              </div>
+
+              <div class="bar-wrap" aria-hidden="true">
+                <div class="stack-bar"><span id="bar-base"></span><span id="bar-iva"></span></div>
+                <div class="bar-legend"><span class="lg-base">Base imponible</span><span class="lg-iva">IVA</span><span class="lg-irpf">Retención IRPF</span></div>
+              </div>
+
+              <button type="button" class="btn btn-soft" id="copy-result">Copiar resultado</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CÓMO FUNCIONA ============================== -->
+    <section id="como-funciona" class="guide-section" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Cómo funciona</p>
+          <h2 id="guide-title">De la base imponible al neto que cobras</h2>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card card g-aqua">
+            <span class="guide-no">1</span>
+            <h3>Suma el IVA a la base</h3>
+            <p>El IVA se calcula sobre la base imponible: base × tipo de IVA. Con 1.000,00 € al 21 % son 210,00 € y el <strong>total de la factura</strong> queda en 1.210,00 €. Ese IVA no es tuyo: lo ingresas en Hacienda con el modelo 303.</p>
+          </article>
+          <article class="guide-card card g-lemon">
+            <span class="guide-no">2</span>
+            <h3>Resta la retención de IRPF</h3>
+            <p>Si facturas a una empresa o a otro autónomo en España por una actividad profesional, tu cliente descuenta una retención sobre la base (15 % general; 7 % si eres nuevo profesional) y la ingresa él con el modelo 111. Es un pago a cuenta de tu IRPF.</p>
+          </article>
+          <article class="guide-card card g-coral">
+            <span class="guide-no">3</span>
+            <h3>Lo que realmente entra en tu cuenta</h3>
+            <p><strong>Neto a cobrar = Total factura − Retención IRPF.</strong> En el ejemplo: 1.210,00 € − 150,00 € = 1.060,00 €. Si ya tienes el total con IVA incluido, activa «Desde total factura» y la calculadora deshace el IVA: base = total ÷ (1 + tipo).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TIPOS ============================== -->
+    <section id="tipos" class="limits-section" aria-labelledby="limits-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Ley 37/1992 del IVA · Reglamento del IRPF</p>
+          <h2 id="limits-title">Tipos y retenciones en 2026</h2>
+        </div>
+        <div class="card table-card">
+          <div class="table-wrap">
+            <table class="rule-table">
+              <thead>
+                <tr><th scope="col">Concepto</th><th scope="col">Tipo</th><th scope="col">Cuándo se aplica</th><th scope="col">Base</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">IVA general</th><td><strong>21 %</strong></td><td>La mayoría de productos y servicios</td><td>art. 90 LIVA</td></tr>
+                <tr><th scope="row">IVA reducido</th><td><strong>10 % · 4 %</strong></td><td>Hostelería, transporte de viajeros, obras en viviendas, algunos alimentos y libros, medicamentos…</td><td>art. 91.Uno y Dos LIVA</td></tr>
+                <tr><th scope="row">IVA 0 % / exención</th><td><strong>0 %</strong></td><td>Operaciones exentas o tipo cero para determinadas operaciones</td><td>art. 20 · art. 91.Cuatro LIVA</td></tr>
+                <tr><th scope="row">IGIC Canarias</th><td><strong>7 %</strong> general</td><td>Operaciones realizadas en Canarias (no es IVA)</td><td>Ley de Canarias del IGIC</td></tr>
+                <tr><th scope="row">Retención profesional general</th><td><strong>15 %</strong></td><td>Actividades profesionales facturadas a empresas o autónomos en España</td><td>art. 95.1 RIRPF</td></tr>
+                <tr><th scope="row">Nuevo profesional</th><td><strong>7 %</strong></td><td>Año de alta y los dos siguientes, si no ejerció actividad profesional el año anterior</td><td>art. 95.1 RIRPF</td></tr>
+                <tr><th scope="row">Estimación objetiva</th><td><strong>1 %</strong></td><td>Determinadas actividades empresariales en estimación objetiva</td><td>art. 95.6 RIRPF</td></tr>
+                <tr><th scope="row">Arrendamiento de local</th><td><strong>19 %</strong></td><td>Alquiler de local a empresa o autónomo</td><td>art. 100 RIRPF</td></tr>
+                <tr><th scope="row">Sin retención</th><td><strong>0 %</strong></td><td>Facturas a particulares o a clientes extranjeros</td><td>art. 76 RIRPF</td></tr>
+                <tr><th scope="row">México (facturas en MXN)</th><td><strong>16 % · 8 %</strong></td><td>IVA general 16 %; franja fronteriza 8 %</td><td>Ley del IVA (México)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-foot">Comprobado el 23.12.2026. La tabla resume los tipos más habituales y no es asesoramiento fiscal: el tipo depende de tu actividad y del cliente, y puede cambiar. Confirma tu caso con un asesor o en la web de la Agencia Tributaria.</p>
+        </div>
+
+        <div class="who-grid">
+          <article class="card who-card">
+            <h3>Empresa o autónomo en España</h3>
+            <p>Profesional: IVA (21/10/4 %) y retención de IRPF (15 %, o 7 % nuevo profesional) sobre la base.</p>
+          </article>
+          <article class="card who-card">
+            <h3>Particular en España</h3>
+            <p>IVA sí; retención de IRPF no. Se factura base + IVA y se cobra el total.</p>
+          </article>
+          <article class="card who-card">
+            <h3>Empresa de la UE con VIES</h3>
+            <p>Inversión del sujeto pasivo: factura sin IVA y sin retención si aplica la regla del art. 84 LIVA.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Preguntas frecuentes</p>
+          <h2 id="faq-title">Cuentasol FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>¿Cómo se calcula el IVA de una factura?</summary>
+            <p>El IVA se calcula multiplicando la base imponible por el tipo de IVA. Con el tipo general del 21 % sobre una base de 1.000,00 €, la cuota de IVA es 210,00 € y el total de la factura es 1.210,00 €. Cuentasol hace el cálculo en ambos sentidos: desde la base imponible o desde el total de la factura si necesitas sacar la base.</p>
+          </details>
+          <details>
+            <summary>¿Qué tipos de IVA existen en España en 2026?</summary>
+            <p>En 2026 el tipo general es el 21 %, los tipos reducidos son el 10 % y el 4 %, y existe además un tipo del 0 % para determinadas operaciones (arts. 90 y 91 de la Ley 37/1992 del IVA). En Canarias se aplica el IGIC, con un tipo general del 7 %, y en Ceuta y Melilla, el IPSI. El tipo que corresponde depende de lo que vendes o facturas, no de lo que elijas.</p>
+          </details>
+          <details>
+            <summary>¿Qué retención de IRPF se aplica a un autónomo?</summary>
+            <p>Con carácter general, las actividades profesionales soportan una retención del 15 % sobre la base imponible cuando facturas a empresas o a otros autónomos en España. Los profesionales que inician la actividad aplican el 7 % en el año de alta y en los dos siguientes. Existen además tipos del 1 % para estimación objetiva o determinadas actividades empresariales y del 19 % para el arrendamiento de locales. La retención se resta del total de la factura.</p>
+          </details>
+          <details>
+            <summary>¿Cuándo se aplica el 7 % por nuevo autónomo?</summary>
+            <p>El 7 % se aplica en el período impositivo en que inicias la actividad profesional y en los dos siguientes, siempre que no hayas ejercido actividad profesional alguna el año anterior al inicio (art. 95 del Reglamento del IRPF). Debes comunicarlo por escrito a tu cliente, que está obligado a conservar esa comunicación; si no lo haces, te retendrán el 15 %.</p>
+          </details>
+          <details>
+            <summary>¿Quién ingresa el IVA y quién ingresa la retención de IRPF?</summary>
+            <p>El IVA lo cobras en la factura, pero no es tuyo: lo ingresas tú en Hacienda con el modelo 303. La retención de IRPF la descuenta tu cliente del pago y la ingresa él a tu nombre con el modelo 111. Es un pago a cuenta de tu IRPF, que luego restas en la declaración de la renta.</p>
+          </details>
+          <details>
+            <summary>¿Cómo funciona el modo inverso desde el total de la factura?</summary>
+            <p>Si ya tienes el total de la factura con IVA incluido y quieres saber cuánto es la base imponible, divide el total entre 1 más el tipo de IVA expresado en decimal. Por ejemplo, 1.210,00 € entre 1,21 da una base de 1.000,00 € y un IVA de 210,00 €. Cuentasol activa este modo con la opción «Desde total factura».</p>
+          </details>
+          <details>
+            <summary>¿Qué es la base imponible?</summary>
+            <p>La base imponible es el importe de la operación antes de impuestos: lo que cobras por tu producto o servicio sin IVA ni retenciones. Sobre ella se calcula la cuota de IVA sumando el tipo al 100 %, y sobre ella se calcula la retención de IRPF restándola. En la factura debe figurar de forma separada, junto al tipo impositivo y la cuota.</p>
+          </details>
+          <details>
+            <summary>¿Puedo cambiar la moneda a USD o MXN?</summary>
+            <p>Sí. La calculadora permite mostrar los importes en euros (EUR), dólares estadounidenses (USD) o pesos mexicanos (MXN) para presupuestos y facturas dirigidos a clientes de otros países. Los tipos de IVA e IRPF que vienen por defecto son los de España; si facturas desde México, puedes elegir los tipos del 16 % o del 8 % o escribir el porcentaje que te corresponda.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se calcula el neto a cobrar de una factura?</summary>
+            <p>El neto a cobrar es el total de la factura (base imponible más IVA) menos la retención de IRPF. Con una base de 1.000,00 €, IVA del 21 % y retención del 15 %, el total de la factura es 1.210,00 €, la retención es 150,00 € y cobras en tu cuenta 1.060,00 €. El IVA lo ingresas tú después con el modelo 303.</p>
+          </details>
+          <details>
+            <summary>¿Es esta calculadora un asesoramiento fiscal?</summary>
+            <p>No. Cuentasol es una herramienta gratuita de KJI Studio para una primera orientación y no sustituye el asesoramiento fiscal, contable o legal de un asesor o gestor. Los tipos de IVA (21 %, 10 %, 4 % y 0 %) y de retención de IRPF (15 %, 7 %, 1 %, 19 % y 0 %) están comprobados a 23 de diciembre de 2026. Verifica siempre tu situación concreta con un profesional o en la web de la Agencia Tributaria.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FUENTES ============================== -->
+    <section id="fuentes" class="sources-section" aria-labelledby="sources-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Fuentes</p>
+          <h2 id="sources-title">Bases oficiales que hemos comprobado</h2>
+        </div>
+        <div class="source-grid">
+          <a class="source-link card" href="https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/IVA/IVA_reperc/Tipos_IVA_2026.pdf" target="_blank" rel="noopener">
+            <span class="source-kicker">AEAT</span>
+            <strong>Tipos impositivos en el IVA 2026</strong>
+            <span>General 21 % · reducidos 10 % y 4 % · tipo 0 %</span>
+          </a>
+          <a class="source-link card" href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/7-otras-obligaciones-fiscales-retenciones/7_1-cuadro-relacion-tipos-retencion-porcentaje.html" target="_blank" rel="noopener">
+            <span class="source-kicker">AEAT</span>
+            <strong>Relación de tipos de retención en porcentaje</strong>
+            <span>15 % · 7 % · 2 % · 1 % · 19 % según actividad</span>
+          </a>
+          <a class="source-link card" href="https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" target="_blank" rel="noopener">
+            <span class="source-kicker">BOE</span>
+            <strong>Ley 37/1992 del Impuesto sobre el Valor Añadido</strong>
+            <span>Arts. 90 y 91: tipos impositivos · art. 20: exenciones</span>
+          </a>
+          <a class="source-link card" href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" target="_blank" rel="noopener">
+            <span class="source-kicker">BOE</span>
+            <strong>RD 439/2007 · Reglamento del IRPF</strong>
+            <span>Art. 95: retención 15 % / 7 % / 1 % · art. 100: alquiler de local</span>
+          </a>
+          <a class="source-link card" href="https://sede.agenciatributaria.gob.es/Sede/iva.html" target="_blank" rel="noopener">
+            <span class="source-kicker">AEAT</span>
+            <strong>IVA — portal de la Agencia Tributaria</strong>
+            <span>Modelo 303, modelo 390 y guías de autónomos</span>
+          </a>
+          <a class="source-link card" href="https://sede.agenciatributaria.gob.es/Sede/irpf.html" target="_blank" rel="noopener">
+            <span class="source-kicker">AEAT</span>
+            <strong>IRPF — portal de la Agencia Tributaria</strong>
+            <span>Modelo 130 y modelo 111: pagos fraccionados y retenciones</span>
+          </a>
+        </div>
+
+        <div class="disclaimer card" id="disclaimer">
+          <h3>Orientación, no es asesoramiento fiscal</h3>
+          <p>Cuentasol es una herramienta gratuita de <strong>KJI Studio</strong> para una primera orientación. No sustituye el asesoramiento fiscal, contable o legal de un asesor, gestor o economista. Los resultados son estimaciones simplificadas basadas en la Ley 37/1992 del IVA y en el Reglamento del IRPF (RD 439/2007) en su redacción comprobada el <strong>23 de diciembre de 2026</strong>. Situaciones como el recargo de equivalencia, la inversión del sujeto pasivo, las operaciones intracomunitarias, el criterio de caja, las deducciones o los tipos especiales no se calculan aquí. Comprueba siempre la normativa vigente y tu caso concreto en la Agencia Tributaria o con un profesional.</p>
+          <p class="disclaimer-meta">Comprobado 2026-12-23 · LIVA arts. 90 y 91 · RIRPF art. 95 y 100 · Tipos IVA 2026 (AEAT) · Retenciones IRPF 2026 (AEAT)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Tarjeta de producto (Kit Autónomo y Emprendedor 2027) — se pinta desde config.js -->
+  <div class="slot-stack">
+    <div id="promo-slot" class="container slot" hidden></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Cuentasol</p>
+        <p class="footer-desc">Calculadora de IVA e IRPF para autónomos · 2026 · por KJI Studio · herramienta web gratuita</p>
+      </div>
+      <div class="footer-meta">
+        <a href="#calculadora">Calculadora</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#tipos">Tipos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#fuentes">Fuentes</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
